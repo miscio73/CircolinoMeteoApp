@@ -1,0 +1,7 @@
+{
+  "name": "Il Circolino Meteo AI",
+  "description": "Applicazione meteo avanzata per Il Circolino, Pecco (TO)",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
